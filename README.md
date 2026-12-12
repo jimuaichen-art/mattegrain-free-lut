@@ -12,7 +12,7 @@ It is subtle on purpose. Use it as the last step on a grade you already like, or
 
 ## What it does, measured
 
-Values are 8-bit, read straight from the file.
+Values on a 0–255 scale, read straight from the file (the file itself stores full-precision values).
 
 | Input | Output | |
 |---|---|---|
